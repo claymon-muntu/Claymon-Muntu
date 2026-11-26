@@ -27,16 +27,8 @@ I share what I'm learning while building — agency growth, client acquisition, 
 
 👉 **[Watch on YouTube → @claymonmuntu](https://www.youtube.com/@claymonmuntu)**
 
-### 💡 What you'll find here
-
-- 🧱 Building in public — products, experiments, and lessons learned
-- 📈 Growth systems for freelancers and agency owners
-- 🤝 Open to collaborations, partnerships, and conversations with fellow builders
-
 ---
 
 <div align="center">
-
-*If something I'm building can help you, let's talk.* ✌️
 
 </div>
