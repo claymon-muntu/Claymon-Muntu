@@ -14,21 +14,3 @@ I help **freelancers, agency owners, and business builders** go from first clien
 
 ---
 
-###  What I'm building
-
-| Project | What it does |
-| --- | --- |
-| **[Clayside](https://clayside.co)** | Tools and systems that help freelancers and agencies win clients and run their business smoothly. |
-| **[6-Figure Agency](#)** | A playbook and community for agency owners scaling to consistent six-figure revenue. |
-
-### 🎥 On YouTube
-
-I share what I'm learning while building — agency growth, client acquisition, systems, and the real behind-the-scenes of running online businesses.
-
-👉 **[Watch on YouTube → @claymonmuntu](https://www.youtube.com/@claymonmuntu)**
-
----
-
-<div align="center">
-
-</div>
