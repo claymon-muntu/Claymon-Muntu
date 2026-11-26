@@ -1,6 +1,5 @@
 <div align="center">
 
-
 # Hey, I'm Claymon 👋
 
 **Founder · Builder · Creator**
@@ -11,6 +10,4 @@ I help **freelancers, agency owners, and business builders** go from first clien
 <a href="https://clayside.co"><img src="https://img.shields.io/badge/Clayside-Visit-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Clayside" /></a>
 
 </div>
-
----
 
